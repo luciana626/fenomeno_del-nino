@@ -1,0 +1,144 @@
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf7fc;
+    color: #17324d;
+}
+
+/* ENCABEZADO */
+header {
+    background: linear-gradient(135deg, #0077b6, #00b4d8);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+/* MENÚ */
+nav {
+    background: #023e8a;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #90e0ef;
+}
+
+/* SECCIONES */
+section {
+    padding: 35px 10%;
+}
+
+h2 {
+    color: #0077b6;
+    margin-bottom: 15px;
+}
+
+/* TARJETAS */
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.tarjeta {
+    background: white;
+    padding: 22px;
+    border-radius: 15px;
+    width: 280px;
+    box-shadow: 0 4px 10px #0002;
+    transition: transform 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-7px);
+}
+
+.tarjeta h3 {
+    color: #0096c7;
+    margin-bottom: 10px;
+}
+
+/* IMÁGENES */
+.imagen {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 15px 0;
+}
+
+/* RECOMENDACIONES */
+.recomendaciones {
+    background: #caf0f8;
+    border-radius: 15px;
+    padding: 25px;
+}
+
+li {
+    margin: 12px 0;
+}
+
+/* BOTÓN */
+.boton {
+    display: inline-block;
+    background: #0077b6;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.boton:hover {
+    background: #023e8a;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background: #023e8a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* ADAPTACIÓN PARA CELULARES */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    section {
+        padding: 25px 5%;
+    }
+
+    .tarjeta {
+        width: 100%;
+    }
+}
